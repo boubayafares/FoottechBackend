@@ -97,3 +97,4 @@ generic CRUD; every module adds its own queries on top.
   was exercised).
 - Match report PDF generation itself isn't implemented — `POST /matches/:id/report`
   just stores a URL you'd generate elsewhere.
+# FoottechBackend
